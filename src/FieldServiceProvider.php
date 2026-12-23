@@ -12,7 +12,6 @@ class FieldServiceProvider extends ServiceProvider
     {
         Nova::serving(function (ServingNova $event): void {
             Nova::script('nova-component-select-database-field', __DIR__.'/../dist/js/field.js');
-            Nova::style('nova-component-select-database-field', __DIR__.'/../dist/css/field.css');
         });
     }
 }

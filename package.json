@@ -1,12 +1,22 @@
 {
+    "name": "nova-component-select-database-field",
     "private": true,
+    "engines": {
+        "node": "^20.19.0 || >=22.12.0"
+    },
     "scripts": {
-        "development": "mix",
-        "production": "mix --production"
+        "dev": "vite build --watch --mode development",
+        "development": "vite build --mode development",
+        "watch": "npm run dev",
+        "build": "vite build",
+        "prod": "npm run production",
+        "production": "npm run build",
+        "pretest": "npm run build",
+        "test": "node --test"
     },
     "devDependencies": {
-        "laravel-mix": "^6.0.41",
-        "vue-loader": "^16.8.3",
-        "webpack": "^5.0.0"
+        "@vitejs/plugin-vue": "^6.1.2",
+        "vite": "^8.4.5",
+        "vue": "^3.5.0"
     }
 }
